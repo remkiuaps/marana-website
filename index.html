@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marana - Biuro Rachunkowe</title>
+    <meta name="description" content="Biuro Rachunkowe Marana - kompleksowe usługi księgowe, doradztwo konsultingowe, optymalizacja podatkowa. Warszawa.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="img/logo.png" alt="Marana" class="logo-img" width="120" height="44">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Strona główna</a></li>
+                <li><a href="o-nas.html" class="nav-link">O nas</a></li>
+                <li class="nav-dropdown">
+                    <a href="uslugi.html" class="nav-link">Usługi <svg class="dropdown-arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><polyline points="2 4 6 8 10 4"/></svg></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="uslugi/ksiegowosc.html">Księgowość</a></li>
+                        <li><a href="uslugi/kadry-i-place.html">Kadry i płace</a></li>
+                        <li><a href="uslugi/optymalizacja-podatkowa.html">Optymalizacja podatkowa</a></li>
+                        <li><a href="uslugi/doradztwo-konsultingowe.html">Doradztwo konsultingowe</a></li>
+                        <li><a href="uslugi/rozliczenia-podatkowe.html">Rozliczenia podatkowe</a></li>
+                        <li><a href="uslugi/zakladanie-firm.html">Zakładanie firm</a></li>
+                    </ul>
+                </li>
+                <li><a href="artykuly.html" class="nav-link">Artykuły</a></li>
+                <li><a href="referencje.html" class="nav-link">Referencje</a></li>
+                <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="Realistic_Accounting_Desk_Macro_Video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content animate-on-scroll">
+<h1 class="hero-title">Księgowość w rytmie <span class="text-accent">Twojego</span> biznesu</h1>
+                <p class="hero-description">Zapewniamy kompleksową obsługę księgową, doradztwo finansowe i pomoc w prowadzeniu działalności gospodarczej. Zaufaj ekspertom z wieloletnim doświadczeniem.</p>
+                <div class="hero-buttons">
+                    <a href="kontakt.html" class="btn btn-primary">Skontaktuj się</a>
+                    <a href="uslugi.html" class="btn btn-outline">Poznaj ofertę</a>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="hero-card">
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number"><span class="hero-stat-value" data-target="500">0</span><span class="hero-stat-suffix">+</span></span>
+                            <span class="hero-stat-label">Obsłużonych klientów</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number"><span class="hero-stat-value" data-target="15">0</span><span class="hero-stat-suffix">+</span></span>
+                            <span class="hero-stat-label">Lat doświadczenia</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number"><span class="hero-stat-value" data-target="100">0</span><span class="hero-stat-suffix">%</span></span>
+                            <span class="hero-stat-label">Zadowolonych klientów</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Mini Section -->
+    <section class="section services" id="uslugi">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">W czym pomóc <em>Twojej firmie?</em></h2>
+                <p class="section-subtitle">W naszej ofercie znajdą Państwo szereg kompleksowych usług księgowych, do których należą:</p>
+            </div>
+            <div class="services-grid animate-on-scroll">
+                <a href="uslugi/ksiegowosc.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="8" width="44" height="52" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                            <line x1="20" y1="22" x2="44" y2="22" stroke="currentColor" stroke-width="2"/>
+                            <line x1="20" y1="32" x2="44" y2="32" stroke="currentColor" stroke-width="2"/>
+                            <line x1="20" y1="42" x2="34" y2="42" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="22" cy="22" r="2" fill="currentColor"/>
+                            <circle cx="22" cy="32" r="2" fill="currentColor"/>
+                            <circle cx="22" cy="42" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Księgowość</h3>
+                    <p class="service-desc">Prowadzenie pełnej księgowości, ksiąg rachunkowych oraz podatkowej księgi przychodów i rozchodów.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+                <a href="uslugi/kadry-i-place.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="20" r="8" stroke="currentColor" stroke-width="2.5"/>
+                            <circle cx="40" cy="20" r="8" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M10 52c0-10 8-16 22-16s22 6 22 16" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                            <rect x="26" y="40" width="12" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <line x1="30" y1="46" x2="36" y2="46" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="30" y1="50" x2="36" y2="50" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Kadry i płace</h3>
+                    <p class="service-desc">Kompleksowa obsługa kadrowo-płacowa, prowadzenie dokumentacji pracowniczej.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+                <a href="uslugi/optymalizacja-podatkowa.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="48" height="48" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M18 44l10-14 8 8 12-16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M42 22h6m0 0v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Optymalizacja podatkowa</h3>
+                    <p class="service-desc">Legalne strategie minimalizacji obciążeń podatkowych dla Twojej firmy.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+                <a href="uslugi/doradztwo-konsultingowe.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="12" y="28" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                            <circle cx="32" cy="18" r="10" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M28 18l2 2 5-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="22" y1="40" x2="42" y2="40" stroke="currentColor" stroke-width="2"/>
+                            <line x1="22" y1="48" x2="36" y2="48" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Doradztwo konsultingowe</h3>
+                    <p class="service-desc">Doradztwo finansowe i biznesowe podmiotom gospodarczym.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+                <a href="uslugi/rozliczenia-podatkowe.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="48" height="36" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                            <line x1="8" y1="20" x2="56" y2="20" stroke="currentColor" stroke-width="2"/>
+                            <text x="32" y="36" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">PIT</text>
+                            <path d="M20 52h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M26 52v4h12v-4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Rozliczenia podatkowe</h3>
+                    <p class="service-desc">Profesjonalne rozliczenia podatkowe PIT, CIT, VAT.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+                <a href="uslugi/zakladanie-firm.html" class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="14" y="16" width="36" height="40" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                            <path d="M24 16V10c0-2 2-4 8-4s8 2 8 4v6" stroke="currentColor" stroke-width="2.5"/>
+                            <circle cx="32" cy="32" r="6" stroke="currentColor" stroke-width="2.5"/>
+                            <line x1="32" y1="28" x2="32" y2="32" stroke="currentColor" stroke-width="2"/>
+                            <line x1="32" y1="32" x2="35" y2="30" stroke="currentColor" stroke-width="2"/>
+                            <line x1="22" y1="46" x2="42" y2="46" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Zakładanie firm</h3>
+                    <p class="service-desc">Pomoc w zakładaniu i rejestracji działalności gospodarczej.</p>
+                    <span class="service-link">Sprawdź</span>
+                </a>
+            </div>
+            <div class="section-more animate-on-scroll">
+                <a href="uslugi.html" class="btn btn-outline">Zobacz pełną ofertę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Mini Section -->
+    <section class="section references" id="referencje">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Co mówią nasi <em>Klienci?</em></h2>
+                <p class="section-subtitle">Poznaj opinie naszych zadowolonych klientów, którzy zaufali naszemu doświadczeniu.</p>
+            </div>
+            <div class="slider-wrapper animate-on-scroll">
+                <button class="slider-btn slider-btn-prev" id="refPrev" aria-label="Poprzedni">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="slider-track-container">
+                    <div class="slider-track" id="refTrack">
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Moja współpraca z tym biurem trwa już od ponad 4 lat i mogę ją ocenić bardzo pozytywnie. Na szczególną pochwałę zasługuje bardzo dobry kontakt — zawsze mogę liczyć na szybką i rzeczową odpowiedź. Obsługa jest profesjonalna, a pracownicy wykazują się dużą dbałością o szczegóły.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">MO</div>
+                                <div>
+                                    <p class="ref-name">Monika Osińska</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Pełen profesjonalizm. Zatrudnione osoby na bieżąco są z przepisami podatkowymi i rachunkowymi. Obsługa przemiła i pomocna. Polecam jak najbardziej.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">MK</div>
+                                <div>
+                                    <p class="ref-name">Mariusz Klimek</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Współpracujemy z biurem rachunkowym Marana od 10 lat. Zakres współpracy to prowadzenie ewidencji księgowych oraz obsługa kadrowo płacowa. Jesteśmy bardzo zadowoleni i cenimy sobie profesjonalizm oraz rzetelność, jaką oferuje biuro rachunkowe Marana.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">AP</div>
+                                <div>
+                                    <p class="ref-name">Aam-Pol</p>
+                                    <p class="ref-company">Przedsiębiorstwo Handlowo Usługowe</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Współpraca w zakresie pełnej obsługi księgowej. Wszystko w terminie. Polecam to biuro rachunkowe.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">KB</div>
+                                <div>
+                                    <p class="ref-name">Katarzyna Burchacka</p>
+                                    <p class="ref-company">Projektuj Marzenia / Design Dream Studio</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Bardzo dobra obsługa księgowa, wszystko realizowane od ręki.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">SF</div>
+                                <div>
+                                    <p class="ref-name">Studio Flow</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                        <div class="ref-card">
+                            <div class="ref-quote-icon">
+                                <svg viewBox="0 0 32 32" fill="currentColor"><path d="M6 18h6l-4 8h4l4-8V8H6v10zm14 0h6l-4 8h4l4-8V8H20v10z"/></svg>
+                            </div>
+                            <p class="ref-text">Polecam! Współpracujemy od bardzo dawna. Nigdy nie było żadnych problemów.</p>
+                            <div class="ref-author">
+                                <div class="ref-avatar">NB</div>
+                                <div>
+                                    <p class="ref-name">Barbara Nosarzewska</p>
+                                </div>
+                            </div>
+                            <div class="ref-stars">
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                                <svg viewBox="0 0 20 20" fill="#F5A623"><path d="M10 1l2.5 6.5H19l-5.3 4 2 6.5L10 14l-5.7 4 2-6.5L1 7.5h6.5z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn slider-btn-next" id="refNext" aria-label="Następny">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+            <div class="slider-nav">
+                <div class="slider-dots" id="refDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Mini Section -->
+    <section class="section contact" id="kontakt">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Skontaktuj się <em>z nami</em></h2>
+                <p class="section-subtitle">Masz pytania? Chcesz poznać szczegóły naszej oferty? Napisz do nas lub zadzwoń!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Adres</h4>
+                            <p>ul. Wólczyńska 65/149<br>01-931 Warszawa<br>Mazowieckie</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+48502183946">502 183 946</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:sekretariat@marana.pl">sekretariat@marana.pl</a></p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form animate-on-scroll" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko</label>
+                        <input type="text" id="name" name="name" required placeholder="Jan Kowalski">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adres email</label>
+                        <input type="email" id="email" name="email" required placeholder="jan@firma.pl">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone" placeholder="500 000 000">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Wiadomość</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="W czym możemy Ci pomóc?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Wyślij wiadomość</button>
+                    <div class="form-success" id="formSuccess">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <p>Dziękujemy! Twoja wiadomość została wysłana. Odezwiemy się wkrótce.</p>
+                    </div>
+                </form>
+            </div>
+            <div class="section-more animate-on-scroll">
+                <a href="kontakt.html" class="btn btn-outline">Pełna strona kontaktowa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img class="footer-logo-img" src="img/Gemini_Generated_Image_t7pjtnt7pjtnt7pj-removebg-preview.png" alt="Marana" width="160" height="60">
+                    <p>Profesjonalne usługi księgowe dla Twojej firmy. Zaufaj ekspertom z wieloletnim doświadczeniem.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1BFiMm2itC/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/marana_ksiegowosc?igsh=MXh0YW5yOGMzdm53MA==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="index.html">Strona główna</a></li>
+                        <li><a href="o-nas.html">O nas</a></li>
+                        <li><a href="uslugi.html">Usługi</a></li>
+                        <li><a href="artykuly.html">Artykuły</a></li>
+                        <li><a href="referencje.html">Referencje</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Usługi</h4>
+                    <ul>
+                        <li><a href="uslugi/ksiegowosc.html">Księgowość</a></li>
+                        <li><a href="uslugi/kadry-i-place.html">Kadry i płace</a></li>
+                        <li><a href="uslugi/optymalizacja-podatkowa.html">Optymalizacja podatkowa</a></li>
+                        <li><a href="uslugi/doradztwo-konsultingowe.html">Doradztwo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>ul. Wólczyńska 65/149<br>01-931 Warszawa</p>
+                    <p><a href="tel:+48502183946">502 183 946</a></p>
+                    <p><a href="mailto:sekretariat@marana.pl">sekretariat@marana.pl</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Biuro Rachunkowe Marana. Wszelkie prawa zastrzeżone.</p>
+                <a href="polityka-prywatnosci.html" class="footer-privacy-link">Polityka prywatności</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js?v=4"></script>
+</body>
+</html>
